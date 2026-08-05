@@ -71,6 +71,12 @@ pytest                    # correr los 780+ tests
 Python · SQLite · FastAPI · spaCy · requests/BeautifulSoup · feedparser ·
 python-telegram-bot · whisper · tesseract · pytest
 
+## Licencia
+
+**GNU GPL v3** — ver `LICENSE`. Software libre y de código abierto, con copyleft:
+cualquier obra derivada debe distribuirse bajo la misma licencia y con el código
+fuente disponible.
+
 ## Nota de privacidad
 
 Este repo es un portfolio curado: los tokens, credenciales, aliases de pago,
