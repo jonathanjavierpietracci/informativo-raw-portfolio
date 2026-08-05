@@ -1,0 +1,147 @@
+# ── Keywords del sistema de filtro ──────────────────────────────────────────
+# Externalizado desde filter_engine.py para edición sin tocar código.
+# Formato: categoría → palabras clave (se matchean en título+preview)
+# Los patterns son regex. Las keywords son match exacto (case-insensitive).
+#
+# Este archivo se carga al inicio con fallback a valores hardcodeados.
+# Se puede recargar en caliente con: recargar_keywords()
+# ──────────────────────────────────────────────────────────────────────────────
+
+farandula:
+  keywords:
+    - wanda nara
+    - gh
+    - gran hermano
+    - bailando
+    - separación
+    - divorcio
+    - escándalo
+    - chimento
+    - cotillón
+    - famoso
+    - famosa
+    - reality
+    - espectáculos
+    - espectaculos
+    - "angel de britti"
+    - lizy tagliani
+    - prensa rosario
+  patterns:
+    - "\\btelevidentes\\b"
+    - "\\brating\\b"
+    - "\\bcelebrity\\b"
+
+lifestyle:
+  keywords:
+    - receta
+    - cocina
+    - decoración
+    - decoracion
+    - bienestar
+    - "tu casa"
+    - "tu hogar"
+    - manualidades
+    - "10 tips"
+    - "5 consejos"
+    - "3 claves"
+    - organizadores
+    - "plan de ahorro"
+    - "ahorro para"
+  patterns:
+    - "\\bcuidados\\b"
+    - "\\bbeauty\\b"
+    - "\\bmoda\\b"
+
+publinota:
+  keywords:
+    - "presentó su nuevo"
+    - "inauguró sus nuevas"
+    - "lanzó al mercado"
+    - "empresa líder"
+    - "solución innovadora"
+    - "grupo techint"
+    - "mercedes benz"
+    - "lanzamiento oficial"
+    - "nueva sede"
+  patterns:
+    - "\\bpatrocinado\\b"
+    - "\\bsponsored\\b"
+    - "\\bcontenido pago\\b"
+
+soft_news:
+  keywords:
+    - "conocé la historia"
+    - "conocé a"
+    - "emprendedor"
+    - "emprendedora"
+    - "pequeña empresa"
+    - "historias que inspiran"
+    - "historias de superación"
+    - emocionó
+    - conmueve
+    - "se volvió viral"
+    - viral
+    - "acto escolar"
+    - "fin de curso"
+    - egresados
+  patterns:
+    - "\\breceta\\b"
+    - "\\bconsejos para\\b"
+
+clickbait:
+  patterns:
+    - "no vas a creer"
+    - "lo que nadie te dice"
+    - "lo que pasó después"
+    - "te va a sorprender"
+    - "no te lo pierdas"
+    - "imperdible"
+    - "no podés dejar de"
+    - "esto es lo que"
+    - "la verdad sobre"
+    - "el motivo por el que"
+    - "descubrí cómo"
+    - "aprendé cómo"
+
+junk_title:
+  short_title_min: 12
+  patterns:
+    - "^\\d{1,2}:\\d{2}\\s*(hs|horas)?$"
+    - "^último momento\\b"
+    - "^importante\\b"
+    - "^alerta\\b"
+    - "^atención\\b"
+    - "^noticia de último momento$"
+  list_pattern:
+    keywords: ["mirá", "así", "así quedó", "las fotos", "el video", "los videos"]
+    min_items: 2
+
+propaganda:
+  keywords:
+    - nazi
+    - "régimen de kiev"
+    - "bandera roja"
+    - "liberó rusia"
+    - deep state
+    - "agenda 2030"
+    - "nuevo orden mundial"
+    - "élite global"
+    - "gran reemplazo"
+    - "genocidio blanco"
+  patterns:
+    - "\\blavender\\s+mefa\\b"
+    - "\\bchemtrail\\b"
+    - "\\bterraplanis\\w+\\b"
+
+ia_generic:
+  threshold_discard: 1.5  # suma de matches que activa descarte
+  patterns:
+    - "es importante destacar"
+    - "cabe mencionar"
+    - "en este sentido"
+    - "vale la pena señalar"
+    - "no obstante"
+    - "por otra parte"
+    - "es fundamental"
+    - "es crucial"
+    - "es relevante"

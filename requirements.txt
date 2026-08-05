@@ -1,0 +1,28 @@
+requests>=2.31
+beautifulsoup4>=4.12
+lxml>=5.0
+feedparser>=6.0
+
+# API REST
+fastapi>=0.138
+uvicorn>=0.49
+
+# NLP / Geo clasificación
+spacy>=3.8
+
+# Schema validation
+pydantic>=2.0
+
+# Modelo spaCy (post-install step):
+#   python -m spacy download es_core_news_sm
+# O bien instalar desde wheel:
+#   pip install https://github.com/explosion/spacy-models/releases/download/es_core_news_sm-3.8.0/es_core_news_sm-3.8.0-py3-none-any.whl
+
+# MEPT — multimedia / OCR / transcripción
+openai-whisper>=20240930
+Pillow>=10.0
+yt-dlp>=2024.0
+pytesseract>=0.3
+
+# Bot de suscripciones Telegram
+python-telegram-bot>=22.0

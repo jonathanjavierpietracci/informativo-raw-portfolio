@@ -1,0 +1,50 @@
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+*.egg-info/
+.pytest_cache/
+
+# Base de datos / logs (runtime)
+*.db
+*.db-journal
+*.db-wal
+*.db-shm
+*.log
+*.pid
+
+# Secretos
+.env
+token.txt
+chat_id.txt
+admin_chat_id.txt
+*.token
+*.secret
+*github*token*
+*ghp_*
+
+# Runtime del pipeline
+article_cache.json
+confidence_cache.json
+pasquin_data.json
+pasquin_final.json
+pasquin_rewrite.json
+pasquin_output.txt
+pasquin_historico.json
+segundo_mensaje*.txt
+whatsapp_output.txt
+cierre.txt
+borrador.txt
+
+# Sensible
+publisher/comprobantes/
+publisher/noticias.db
+publisher/docs/archivo/
+whatsapp/
+
+# Media descargada
+*.mp4
+*.jpg
+*.png
+*.pdf
